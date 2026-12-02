@@ -1,0 +1,33 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 48/148 [00:00<00:00, 473.54it/s]Loading weights:  65%|██████▍   | 96/148 [00:00<00:00, 411.36it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 595.54it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: malteos/gpt2-uk
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+transformer.h.{0...11}.attn.masked_bias | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  50/500  EM=0.800  143.1 ms/sent
+ 100/500  EM=0.830  124.9 ms/sent
+ 150/500  EM=0.820  111.1 ms/sent
+ 200/500  EM=0.825  104.3 ms/sent
+ 250/500  EM=0.824  101.3 ms/sent
+ 300/500  EM=0.807  100.9 ms/sent
+ 350/500  EM=0.800  98.3 ms/sent
+ 400/500  EM=0.802  96.7 ms/sent
+ 450/500  EM=0.796  95.3 ms/sent
+ 500/500  EM=0.798  94.1 ms/sent
+{
+  "model": "gpt2-uk",
+  "params_m": 124,
+  "em_norm": 0.798,
+  "em_raw": 0.682,
+  "wer": 0.0236750651607298,
+  "mean_ref_rank": 1.246,
+  "load_s": 41.6,
+  "ms_per_sentence": 94.1,
+  "tokens_per_sentence": 14.9,
+  "weights_mb_fp32": 498,
+  "rss_increase_mb": 686,
+  "threads": 4
+}

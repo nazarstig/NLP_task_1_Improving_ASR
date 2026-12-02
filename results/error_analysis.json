@@ -1,0 +1,1093 @@
+{
+  "type_names": {
+    "deletion_function": "missing function word",
+    "deletion_content": "missing content word",
+    "insertion_repeat": "inserted/repeated word",
+    "insertion_other": "inserted word",
+    "split_merge": "word split / merged",
+    "ending": "wrong ending (morphology)",
+    "spelling": "spelling / phonetic substitution",
+    "multi": "multiple edits"
+  },
+  "candidate_error_types": {
+    "multi": 1335,
+    "spelling": 1147,
+    "ending": 462,
+    "deletion_function": 282,
+    "insertion_repeat": 125,
+    "insertion_other": 9,
+    "split_merge": 1
+  },
+  "pairwise_accuracy": {
+    "llm_Qwen2.5-0.5B": {
+      "multi": 0.949063670411985,
+      "ending": 0.8982683982683982,
+      "spelling": 0.9040976460331299,
+      "deletion_function": 0.9787234042553191,
+      "insertion_repeat": 0.168,
+      "insertion_other": 0.0,
+      "split_merge": 0.0
+    },
+    "llm_gpt2-uk": {
+      "multi": 0.9925093632958801,
+      "ending": 0.974025974025974,
+      "spelling": 0.972972972972973,
+      "deletion_function": 0.9893617021276596,
+      "insertion_repeat": 0.512,
+      "insertion_other": 0.4444444444444444,
+      "split_merge": 0.0
+    },
+    "news_100K_1gram": {
+      "multi": 0.9838951310861423,
+      "ending": 0.9621212121212122,
+      "spelling": 0.9742807323452485,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.592,
+      "insertion_other": 0.0,
+      "split_merge": 0.0
+    },
+    "news_100K_2gram": {
+      "multi": 0.9928838951310861,
+      "ending": 0.9707792207792207,
+      "spelling": 0.9742807323452485,
+      "deletion_function": 0.9964539007092199,
+      "insertion_repeat": 0.824,
+      "insertion_other": 0.7777777777777778,
+      "split_merge": 0.0
+    },
+    "news_100K_3gram": {
+      "multi": 0.9951310861423222,
+      "ending": 0.9707792207792207,
+      "spelling": 0.9760244115082825,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.824,
+      "insertion_other": 0.7777777777777778,
+      "split_merge": 0.0
+    },
+    "news_10K_1gram": {
+      "multi": 0.9636704119850187,
+      "ending": 0.8787878787878788,
+      "spelling": 0.8966870095902354,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.64,
+      "insertion_other": 0.0,
+      "split_merge": 0.0
+    },
+    "news_10K_2gram": {
+      "multi": 0.9749063670411985,
+      "ending": 0.8809523809523809,
+      "spelling": 0.8984306887532694,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.744,
+      "insertion_other": 0.5555555555555556,
+      "split_merge": 0.0
+    },
+    "news_10K_3gram": {
+      "multi": 0.9749063670411985,
+      "ending": 0.8831168831168831,
+      "spelling": 0.8984306887532694,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.736,
+      "insertion_other": 0.5555555555555556,
+      "split_merge": 0.0
+    },
+    "news_1M_1gram": {
+      "multi": 0.9913857677902622,
+      "ending": 0.9794372294372294,
+      "spelling": 0.9891020052310375,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.56,
+      "insertion_other": 0.0,
+      "split_merge": 0.0
+    },
+    "news_1M_2gram": {
+      "multi": 0.998876404494382,
+      "ending": 0.9891774891774892,
+      "spelling": 0.9899738448125545,
+      "deletion_function": 0.9858156028368794,
+      "insertion_repeat": 0.904,
+      "insertion_other": 0.6666666666666666,
+      "split_merge": 0.0
+    },
+    "news_1M_3gram": {
+      "multi": 0.99812734082397,
+      "ending": 0.9891774891774892,
+      "spelling": 0.9899738448125545,
+      "deletion_function": 0.9858156028368794,
+      "insertion_repeat": 0.92,
+      "insertion_other": 0.7777777777777778,
+      "split_merge": 0.0
+    },
+    "news_5M_1gram": {
+      "multi": 0.9932584269662922,
+      "ending": 0.9848484848484849,
+      "spelling": 0.994768962510898,
+      "deletion_function": 1.0,
+      "insertion_repeat": 0.56,
+      "insertion_other": 0.0,
+      "split_merge": 0.0
+    },
+    "news_5M_2gram": {
+      "multi": 0.9992509363295881,
+      "ending": 0.9913419913419913,
+      "spelling": 0.997384481255449,
+      "deletion_function": 0.9716312056737588,
+      "insertion_repeat": 0.944,
+      "insertion_other": 0.7777777777777778,
+      "split_merge": 0.0
+    },
+    "news_5M_3gram": {
+      "multi": 0.998501872659176,
+      "ending": 0.9913419913419913,
+      "spelling": 0.997384481255449,
+      "deletion_function": 0.9716312056737588,
+      "insertion_repeat": 0.96,
+      "insertion_other": 0.8888888888888888,
+      "split_merge": 0.0
+    }
+  },
+  "pairwise_accuracy_oov": {
+    "llm_Qwen2.5-0.5B": {
+      "all in vocabulary": 0.7890466531440162,
+      "OOV involved": 0.9423157894736842
+    },
+    "llm_gpt2-uk": {
+      "all in vocabulary": 0.9107505070993914,
+      "OOV involved": 0.9852631578947368
+    },
+    "news_100K_1gram": {
+      "all in vocabulary": 0.9188640973630832,
+      "OOV involved": 0.9791578947368421
+    },
+    "news_100K_2gram": {
+      "all in vocabulary": 0.9655172413793104,
+      "OOV involved": 0.9812631578947368
+    },
+    "news_100K_3gram": {
+      "all in vocabulary": 0.9675456389452333,
+      "OOV involved": 0.9829473684210527
+    },
+    "news_10K_1gram": {
+      "all in vocabulary": 0.9143002028397565,
+      "OOV involved": 0.9185263157894736
+    },
+    "news_10K_2gram": {
+      "all in vocabulary": 0.941683569979716,
+      "OOV involved": 0.9223157894736842
+    },
+    "news_10K_3gram": {
+      "all in vocabulary": 0.941683569979716,
+      "OOV involved": 0.9223157894736842
+    },
+    "news_1M_1gram": {
+      "all in vocabulary": 0.9163286004056795,
+      "OOV involved": 0.9932631578947368
+    },
+    "news_1M_2gram": {
+      "all in vocabulary": 0.9756592292089249,
+      "OOV involved": 0.9941052631578947
+    },
+    "news_1M_3gram": {
+      "all in vocabulary": 0.9776876267748479,
+      "OOV involved": 0.9941052631578947
+    },
+    "news_5M_1gram": {
+      "all in vocabulary": 0.9168356997971603,
+      "OOV involved": 0.9978947368421053
+    },
+    "news_5M_2gram": {
+      "all in vocabulary": 0.9787018255578094,
+      "OOV involved": 0.9978947368421053
+    },
+    "news_5M_3gram": {
+      "all in vocabulary": 0.9807302231237323,
+      "OOV involved": 0.9978947368421053
+    }
+  },
+  "oov_counts": {
+    "all in vocabulary": 986,
+    "OOV involved": 2375
+  },
+  "best_model": "news_5M_3gram",
+  "failures": [
+    {
+      "utt_id": "ua_title_0025",
+      "reference": "СТАХОВСЬКИЙ: «Матч Ференцвароша в літаку додивлявся. Ребров – герой»",
+      "selected": "СТАХОВСЬКИЙ: « Матч Ференцвароша в в літаку дотивлявся. Ребров – герой »",
+      "type": "multi",
+      "diff": [
+        [
+          "∅",
+          "в"
+        ],
+        [
+          "додивлявся",
+          "дотивлявся"
+        ]
+      ],
+      "ppl_selected": 25405.7,
+      "ppl_reference": 32550.4,
+      "oov_selected": 1,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0027",
+      "reference": "{Львів} – {Зоря} ⇒ Дивитися онлайн текстову трансляцію ≺{22.05.2019}≻ {Футбол} на СПОРТ.UA",
+      "selected": "{Львів} –{Зоря} ⇒ Дивитися онлайн текстову трансляцію ≺{22. 05. 2019} ≻{Футбол} СПОРТ. UA",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "на",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 2215.2,
+      "ppl_reference": 2661.5,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0059",
+      "reference": "Рух — Інгулець. Відео голу Козака",
+      "selected": "Рух — Інгулець. Відео Відео голу Козака",
+      "type": "insertion_repeat",
+      "diff": [
+        [
+          "∅",
+          "відео"
+        ]
+      ],
+      "ppl_selected": 2474.4,
+      "ppl_reference": 2673.4,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0060",
+      "reference": "Кривий логотип Apple на iPhone підвищив вартість смартфона в рази",
+      "selected": "Кривий логотип Apple iPhone підвищив вартість смартфона в рази",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "на",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 1950.5,
+      "ppl_reference": 2231.9,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0073",
+      "reference": "Порошенко сказав, що плітки про \"зраду\" та обмін України на Сирію - це московські фантазії",
+      "selected": "Порошенко сказав, що плітки про \"зраду\" та обмін України на Сирію - це ж московські фантазії",
+      "type": "insertion_other",
+      "diff": [
+        [
+          "∅",
+          "ж"
+        ]
+      ],
+      "ppl_selected": 1213.8,
+      "ppl_reference": 1366.1,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0108",
+      "reference": "Story Pins: у Pinterest теж з'являться \"сторіс\"",
+      "selected": "Story Pins: у Pinterest теж з ' являться \" сторіз \"",
+      "type": "ending",
+      "diff": [
+        [
+          "сторіс",
+          "сторіз"
+        ]
+      ],
+      "ppl_selected": 59401.2,
+      "ppl_reference": 66492.3,
+      "oov_selected": 1,
+      "oov_reference": 1,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0144",
+      "reference": "Росія влаштувала військові навчання в Криму",
+      "selected": "Росія влаштувала військові військові навчання в Криму",
+      "type": "insertion_repeat",
+      "diff": [
+        [
+          "∅",
+          "військові"
+        ]
+      ],
+      "ppl_selected": 197.1,
+      "ppl_reference": 221.3,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0170",
+      "reference": "{Колос} – {Маріуполь} ⇒ Дивитися онлайн текстову трансляцію ≺{12.09.2021}≻ {Футбол} на СПОРТ.UA",
+      "selected": "{Колос} –{Маріуполь} ⇒ Дивитися онлайн текстову трансляцію ≺{12. 09. 2021} ≻{Футбол} СПОРТ. UA",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "на",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 2897.1,
+      "ppl_reference": 3414.7,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0207",
+      "reference": "Кримінальна справа проти Лещенка: нардеп подає в суд на САП",
+      "selected": "Кримінальна справа проти Лещенко: нардеп подає в суд на САП",
+      "type": "ending",
+      "diff": [
+        [
+          "лещенка",
+          "лещенко"
+        ]
+      ],
+      "ppl_selected": 362.7,
+      "ppl_reference": 415.6,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0238",
+      "reference": "Три російські військові кораблі пройшли через Босфор у Чорне море",
+      "selected": "Три російські військові кораблі пройшли через Босфор Чорне море",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "у",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 98.5,
+      "ppl_reference": 105.6,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0272",
+      "reference": "Стало відомо, хто буде коментатором біатлону на UA:Перший",
+      "selected": "Стало відомо, хто буде коментатором біатлону UA: Перший",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "на",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 334.3,
+      "ppl_reference": 365.7,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0294",
+      "reference": "Бостад. Козлова стартувала з перемоги, Лопатецька вилетіла",
+      "selected": "Постад. Козлова стартувала з перемоги, Лопатецька вилетіла",
+      "type": "spelling",
+      "diff": [
+        [
+          "бостад",
+          "постад"
+        ]
+      ],
+      "ppl_selected": 28247.7,
+      "ppl_reference": 28247.7,
+      "oov_selected": 1,
+      "oov_reference": 1,
+      "tie": true
+    },
+    {
+      "utt_id": "ua_title_0311",
+      "reference": "\"Ісламська держава\" прикривається дітьми, щоб конвоювати заручників на страту",
+      "selected": "\"Ісламська держава\" прикривається дітьми, що б конвоювати заручників на страту",
+      "type": "split_merge",
+      "diff": [
+        [
+          "щоб",
+          "що б"
+        ]
+      ],
+      "ppl_selected": 6100.1,
+      "ppl_reference": 7137.6,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0329",
+      "reference": "«Несемо певну відповідальність». Меркель підтримала продовження транзиту через Україну і після 2024 року",
+      "selected": "« Несемо певну відповідальність ». Меркель підтримала продовження транзиту через Україну після 2024 року",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "і",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 434.5,
+      "ppl_reference": 451.8,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0331",
+      "reference": "PlayStation 5 не отримає зворотної сумісності з іграми для PS1, PS2 і PS3",
+      "selected": "PlayStation 5 не отримає зворотної сумісності з іграми для PS1, PS2 і і PS3",
+      "type": "insertion_repeat",
+      "diff": [
+        [
+          "∅",
+          "і"
+        ]
+      ],
+      "ppl_selected": 10627.0,
+      "ppl_reference": 12439.2,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0342",
+      "reference": "Вчені знайшли диявольську орхідею",
+      "selected": "Вчені знайшли знайшли диявольську орхідею",
+      "type": "insertion_repeat",
+      "diff": [
+        [
+          "∅",
+          "знайшли"
+        ]
+      ],
+      "ppl_selected": 15774.2,
+      "ppl_reference": 18505.8,
+      "oov_selected": 1,
+      "oov_reference": 1,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0394",
+      "reference": "Олександрія – Динамо. Шаран і Луческу назвали стартовий склад на матч",
+      "selected": "Олександрія – Динамо. Шарон і Луческу назвали стартовий склад на матч",
+      "type": "ending",
+      "diff": [
+        [
+          "шаран",
+          "шарон"
+        ]
+      ],
+      "ppl_selected": 1151.5,
+      "ppl_reference": 1202.1,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0413",
+      "reference": "Олександр ДЕНИСОВ: «Це точно підвищення для Яремчука»",
+      "selected": "Олександр ДЕНИСОВ: «Це ж ж точно підвищення для Яремчука»",
+      "type": "multi",
+      "diff": [
+        [
+          "∅",
+          "ж ж"
+        ]
+      ],
+      "ppl_selected": 1984.4,
+      "ppl_reference": 2026.0,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0424",
+      "reference": "Португалія вперше в історії не вийшла в чвертьфінал ЧЄ, а Чехія сенсаційно обіграла Нідерланди",
+      "selected": "Португалія вперше в історії вийшла в чвертьфінал ЧЄ, а Чехія сенсаційно обіграла Нідерланди",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "не",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 184.9,
+      "ppl_reference": 227.9,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0425",
+      "reference": "Ніщо не злякає Францію, - Олланд про відео ІДІЛ",
+      "selected": "Ніщо не злякає Францію, - Олланд про відео відео ІДІЛ",
+      "type": "insertion_repeat",
+      "diff": [
+        [
+          "∅",
+          "відео"
+        ]
+      ],
+      "ppl_selected": 2196.7,
+      "ppl_reference": 2282.6,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    },
+    {
+      "utt_id": "ua_title_0426",
+      "reference": "Снігопади і ожеледиця: в'їзд вантажівок до Києва обмежать 8-9 лютого",
+      "selected": "Снігопади ожеледиця: в ' їзд вантажівок до Києва обмежать 8 - 9 лютого",
+      "type": "deletion_function",
+      "diff": [
+        [
+          "і",
+          "∅"
+        ]
+      ],
+      "ppl_selected": 608.0,
+      "ppl_reference": 727.1,
+      "oov_selected": 0,
+      "oov_reference": 0,
+      "tie": false
+    }
+  ],
+  "failure_types": {
+    "deletion_function": 8,
+    "insertion_repeat": 5,
+    "ending": 3,
+    "multi": 2,
+    "insertion_other": 1,
+    "spelling": 1,
+    "split_merge": 1
+  },
+  "fixed_1gram_to_2gram": {
+    "n": 65,
+    "types": {
+      "insertion_repeat": 47,
+      "multi": 7,
+      "insertion_other": 5,
+      "ending": 4,
+      "spelling": 2
+    },
+    "examples": [
+      {
+        "utt_id": "ua_title_0005",
+        "reference": "Волонтери через брак коштів припиняють вивезення тіл загиблих із зони АТО",
+        "wrong_choice": "Волонтери через брак коштів припиняють вивезення тіл загиблих із зоні АТО",
+        "diff": [
+          [
+            "зони",
+            "зоні"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0011",
+        "reference": "Шість запитань про податкову амністію в Україні: кому варто побоюватися та скільки доведеться платити за легалізацію заощаджень і майна",
+        "wrong_choice": "Шість запитань про податкову амністію в України: кому варто побоюватися та скільки доведеться платити за легалізацію заощаджень і майна",
+        "diff": [
+          [
+            "україні",
+            "україни"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0036",
+        "reference": "Зеленський сказав, чому не задекларував віллу в Італії",
+        "wrong_choice": "Зеленський сказав сказав, чому не задекларував віллу в Італії",
+        "diff": [
+          [
+            "∅",
+            "сказав"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0047",
+        "reference": "Замінити Верланова може заступник голови Податкової за часів Януковича Любченко — джерела НВ",
+        "wrong_choice": "Замінити Верланова може заступник голови Податкової за часів Януковича Януковича Любченко — джерела НВ",
+        "diff": [
+          [
+            "∅",
+            "януковича"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0053",
+        "reference": "Вчені показали \"невразливого\" робота, який може пережити падіння з вертольота",
+        "wrong_choice": "Вчені показали \" невразливого \" робота, який який може пережити падіння з вертольота",
+        "diff": [
+          [
+            "∅",
+            "який"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0062",
+        "reference": "Донні ВАН ДЕ БЕК: «Аякс повинен насолодитися цим матчем»",
+        "wrong_choice": "Данні ВАН ДЕ БЕК: « Аякс повинен насолодитися цим матчем »",
+        "diff": [
+          [
+            "донні",
+            "данні"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0065",
+        "reference": "Кива розказав, чому вів програму на NewsONE",
+        "wrong_choice": "Ківа розказав, чому вів програму на NewsONE",
+        "diff": [
+          [
+            "кива",
+            "ківа"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0074",
+        "reference": "Європейський Китай. Чому Білорусь може стати конкурентом України",
+        "wrong_choice": "Європейський Китай. Чому Білорусь може може стати конкурентом України",
+        "diff": [
+          [
+            "∅",
+            "може"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0087",
+        "reference": "В Україні 53 населених пункти в 5 областях залишилися без електрики",
+        "wrong_choice": "В В України 53 населених пункти в 5 областях залишилися без електрики",
+        "diff": [
+          [
+            "україні",
+            "в україни"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0090",
+        "reference": "Голова Фонду держмайна Сенниченко заявив про тиск з боку нардепа-\"слуги\" Холодова",
+        "wrong_choice": "Голова Фонду держмайна Сенниченко заявив заявив про тиск з боку нардепа - \" слуги \" Холодова",
+        "diff": [
+          [
+            "∅",
+            "заявив"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0101",
+        "reference": "Манафорт отримав від наближеного до Кремля олігарха $60 млн, - ЗМІ",
+        "wrong_choice": "Манафорт отримав від від наближеного до Кремля олігарха $ 60 млн, - ЗМІ",
+        "diff": [
+          [
+            "∅",
+            "від"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0106",
+        "reference": "Чемпіонат Франції. Марсель не може виграти вже в семи матчах поспіль",
+        "wrong_choice": "Чемпіонат Франції. Марсель не може виграти вже ж ж в семи матчах поспіль",
+        "diff": [
+          [
+            "∅",
+            "ж ж"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0107",
+        "reference": "Кабмін розпорядився створити меморіал героїв Небесної сотні",
+        "wrong_choice": "Кабмін розпорядився створити меморіал героїв Небесної сотні сотні",
+        "diff": [
+          [
+            "∅",
+            "сотні"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0111",
+        "reference": "Французька авіакомпанія запускає прямий рейс з Києва до Парижа",
+        "wrong_choice": "Французька авіакомпанія запускає прямий рейс з Києва до до Парижа",
+        "diff": [
+          [
+            "∅",
+            "до"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0113",
+        "reference": "Сенцов розповів, куди саме його етапували",
+        "wrong_choice": "Сенцов розповів, куди саме його його етапували",
+        "diff": [
+          [
+            "∅",
+            "його"
+          ]
+        ],
+        "type": "insertion_repeat"
+      }
+    ]
+  },
+  "broken_1gram_to_2gram": {
+    "n": 9,
+    "examples": [
+      {
+        "utt_id": "ua_title_0060",
+        "reference": "Кривий логотип Apple на iPhone підвищив вартість смартфона в рази",
+        "wrong_choice": "Кривий логотип Apple iPhone підвищив вартість смартфона в рази",
+        "diff": [
+          [
+            "на",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0158",
+        "reference": "Україна і Молдова підписали газову угоду",
+        "wrong_choice": "Україна Молдова підписали газову угоду",
+        "diff": [
+          [
+            "і",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0238",
+        "reference": "Три російські військові кораблі пройшли через Босфор у Чорне море",
+        "wrong_choice": "Три російські військові кораблі пройшли через Босфор Чорне море",
+        "diff": [
+          [
+            "у",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0272",
+        "reference": "Стало відомо, хто буде коментатором біатлону на UA:Перший",
+        "wrong_choice": "Стало відомо, хто буде коментатором біатлону UA: Перший",
+        "diff": [
+          [
+            "на",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0314",
+        "reference": "Ще в двох містах оголошено карантин через грип",
+        "wrong_choice": "Ще двох містах оголошено карантин через грип",
+        "diff": [
+          [
+            "в",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0365",
+        "reference": "Українців попереджають про грози, шквали і град",
+        "wrong_choice": "Українців попереджають про грози, шквали град",
+        "diff": [
+          [
+            "і",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0394",
+        "reference": "Олександрія – Динамо. Шаран і Луческу назвали стартовий склад на матч",
+        "wrong_choice": "Олександрія – Динамо. Шарон і Луческу назвали стартовий склад на матч",
+        "diff": [
+          [
+            "шаран",
+            "шарон"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0416",
+        "reference": "В Україні подорожчали бензин і дизпаливо",
+        "wrong_choice": "В Україні подорожчали бензин дизпаливо",
+        "diff": [
+          [
+            "і",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      },
+      {
+        "utt_id": "ua_title_0426",
+        "reference": "Снігопади і ожеледиця: в'їзд вантажівок до Києва обмежать 8-9 лютого",
+        "wrong_choice": "Снігопади ожеледиця: в ' їзд вантажівок до Києва обмежать 8 - 9 лютого",
+        "diff": [
+          [
+            "і",
+            "∅"
+          ]
+        ],
+        "type": "deletion_function"
+      }
+    ]
+  },
+  "fixed_10K_to_5M": {
+    "n": 146,
+    "types": {
+      "spelling": 67,
+      "insertion_repeat": 30,
+      "ending": 29,
+      "multi": 17,
+      "insertion_other": 3
+    },
+    "examples": [
+      {
+        "utt_id": "ua_title_0000",
+        "reference": "Вайлдер — Ортіс: відео нокауту",
+        "wrong_choice": "Войлтер — Ортіс: відео накауту",
+        "diff": [
+          [
+            "вайлдер",
+            "войлтер"
+          ],
+          [
+            "нокауту",
+            "накауту"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0001",
+        "reference": "Динамо підпише з Родрігешем п'ятирічний контракт",
+        "wrong_choice": "Динамо підпеше з Родрігешем п ' ятирічний контракт",
+        "diff": [
+          [
+            "підпише",
+            "підпеше"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0003",
+        "reference": "На Зеленського немає компромату, бо він з іншої опери, - Коломойський",
+        "wrong_choice": "На Зеленського немає кампромоту, бо він він з іншої опери, - Коломойський",
+        "diff": [
+          [
+            "компромату",
+            "кампромоту"
+          ],
+          [
+            "∅",
+            "він"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0010",
+        "reference": "Рада звільнила голову АМКУ Терентьєва",
+        "wrong_choice": "Рада звильнила голову АМКУ Терентьєва",
+        "diff": [
+          [
+            "звільнила",
+            "звильнила"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0024",
+        "reference": "Вчені відтворили звучання відомої середньовічної мелодії",
+        "wrong_choice": "Вчені відтворили звучання відомої середньавічної мелодії",
+        "diff": [
+          [
+            "середньовічної",
+            "середньавічної"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0026",
+        "reference": "Фонд гарантування вкладів ліквідував ще один банк",
+        "wrong_choice": "Фонд гарантування вкладів ліквідувов ще один банк",
+        "diff": [
+          [
+            "ліквідував",
+            "ліквідувов"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0028",
+        "reference": "В Італії блискавка вбила марафонця",
+        "wrong_choice": "В Італії бліскавка вбила марофонця",
+        "diff": [
+          [
+            "блискавка",
+            "бліскавка"
+          ],
+          [
+            "марафонця",
+            "марофонця"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0029",
+        "reference": "ВІДЕО. Ломаченко вибачився перед уболівальниками за поразку Лопесу",
+        "wrong_choice": "ВІДЕО. Ломаченко вибачився перед уболівальниками за поразку Лопису",
+        "diff": [
+          [
+            "лопесу",
+            "лопису"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0037",
+        "reference": "Чернівецьку область закривають на карантин: виїхати можна буде до опівдня 3 квітня",
+        "wrong_choice": "Чернівецьку область закривають на карантин: виїхати можна буде до апівдня 3 квітня",
+        "diff": [
+          [
+            "опівдня",
+            "апівдня"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0046",
+        "reference": "Примітивна економіка. Як Україні вибратися із пастки сировинної моделі",
+        "wrong_choice": "Примітивна економіка. Як України вибротися із пастки сировинної моделі",
+        "diff": [
+          [
+            "україні вибратися",
+            "україни вибротися"
+          ]
+        ],
+        "type": "multi"
+      },
+      {
+        "utt_id": "ua_title_0049",
+        "reference": "Атлетіко обіграв Бетіс на виїзді",
+        "wrong_choice": "Атлетіко обікрав Бетіс на виїзді",
+        "diff": [
+          [
+            "обіграв",
+            "обікрав"
+          ]
+        ],
+        "type": "spelling"
+      },
+      {
+        "utt_id": "ua_title_0050",
+        "reference": "Київський метрополітен у новорічну ніч працюватиме на 3 години довше",
+        "wrong_choice": "Київський метрополітен у новорічну ніч працюватиме на 3 3 години довше",
+        "diff": [
+          [
+            "∅",
+            "3"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0053",
+        "reference": "Вчені показали \"невразливого\" робота, який може пережити падіння з вертольота",
+        "wrong_choice": "Вчені показали \" невразливого \" робота, який який може пережити падіння з вертольота",
+        "diff": [
+          [
+            "∅",
+            "який"
+          ]
+        ],
+        "type": "insertion_repeat"
+      },
+      {
+        "utt_id": "ua_title_0061",
+        "reference": "Гроза океанів. У США виявили стародавнього гігантського дельфіна",
+        "wrong_choice": "Гроза океанів. У США виявили стародавнього гігантського дельфіно",
+        "diff": [
+          [
+            "дельфіна",
+            "дельфіно"
+          ]
+        ],
+        "type": "ending"
+      },
+      {
+        "utt_id": "ua_title_0062",
+        "reference": "Донні ВАН ДЕ БЕК: «Аякс повинен насолодитися цим матчем»",
+        "wrong_choice": "Данні ВАН ДЕ БЕК: « Аякс повинен насолодитися цим матчем »",
+        "diff": [
+          [
+            "донні",
+            "данні"
+          ]
+        ],
+        "type": "spelling"
+      }
+    ]
+  }
+}

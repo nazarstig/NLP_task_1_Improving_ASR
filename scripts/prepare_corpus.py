@@ -7,9 +7,8 @@ sentence is kept with probability --keep-prob, until --target sentences are
 collected, i.e. the sample spans a window ~1/keep_prob times larger.
 
 Outputs (data/corpus/):
-  news_full.txt          shuffled sample of --target unique sentences
   news_{10K,100K,1M,5M}.txt  nested prefixes of the shuffled sample
-  corpus_stats.json      counts for the report
+  corpus_stats.json          counts for the report
 """
 import argparse, bz2, json, random, sys, time
 from pathlib import Path
@@ -59,6 +58,7 @@ def main():
               leaked_reference=0, leaked_candidate=0, sampled_out=0, kept=0)
     seen, kept = set(), []
     t0, last = time.time(), 0
+    nbytes = 0
     for line, nbytes in stream_lines(URL):
         st["raw_lines"] += 1
         if not line.strip():
@@ -87,9 +87,8 @@ def main():
     st["kept"] = len(kept)
     st["compressed_mb_read"] = round(nbytes / 1e6, 1)
     st["seconds"] = round(time.time() - t0)
+    st["reached_end_of_file"] = len(kept) < args.target
     rng.shuffle(kept)
-    with open(out / "news_full.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(kept) + "\n")
     subsets = {}
     for name, n in SIZES.items():
         if n > len(kept):

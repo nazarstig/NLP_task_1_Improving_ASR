@@ -1,0 +1,13 @@
+model,ppl,ppl_no_eos,total_logp,ppl_shorter,ppl_no_eos_shorter,total_logp_shorter
+news_100K_1gram,0.788,0.744,0.384,0,0,293
+news_100K_2gram,0.886,0.852,0.622,1,0,172
+news_100K_3gram,0.892,0.854,0.652,0,0,158
+news_10K_1gram,0.64,0.602,0.27,0,0,303
+news_10K_2gram,0.684,0.65,0.402,0,0,232
+news_10K_3gram,0.688,0.656,0.404,0,0,231
+news_1M_1gram,0.832,0.798,0.43,0,0,277
+news_1M_2gram,0.938,0.916,0.71,4,2,139
+news_1M_3gram,0.942,0.914,0.744,4,3,122
+news_5M_1gram,0.842,0.806,0.45,0,0,270
+news_5M_2gram,0.954,0.946,0.746,8,3,125
+news_5M_3gram,0.958,0.944,0.806,8,8,94

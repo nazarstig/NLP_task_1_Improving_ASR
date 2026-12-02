@@ -1,0 +1,3 @@
+model,params_m,em_norm,em_raw,wer,mean_ref_rank,load_s,ms_per_sentence,tokens_per_sentence,weights_mb_fp32,rss_increase_mb,threads
+Qwen2.5-0.5B,494,0.53,0.458,0.060165073848827105,1.69,21.4,408.6,31.1,1976,2272,4
+gpt2-uk,124,0.798,0.682,0.0236750651607298,1.246,41.6,94.1,14.9,498,686,4

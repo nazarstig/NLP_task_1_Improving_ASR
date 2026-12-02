@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:11<55:13, 11.47s/it]Loading weights:  99%|█████████▉| 287/290 [00:11<00:00, 35.16it/s]Loading weights: 100%|██████████| 290/290 [00:11<00:00, 25.01it/s]
+  50/500  EM=0.540  406.3 ms/sent
+ 100/500  EM=0.530  401.3 ms/sent
+ 150/500  EM=0.533  392.1 ms/sent
+ 200/500  EM=0.545  386.4 ms/sent
+ 250/500  EM=0.532  384.3 ms/sent
+ 300/500  EM=0.530  391.9 ms/sent
+ 350/500  EM=0.526  390.9 ms/sent
+ 400/500  EM=0.520  391.3 ms/sent
+ 450/500  EM=0.524  395.1 ms/sent
+ 500/500  EM=0.530  408.6 ms/sent
+{
+  "model": "Qwen2.5-0.5B",
+  "params_m": 494,
+  "em_norm": 0.53,
+  "em_raw": 0.458,
+  "wer": 0.060165073848827105,
+  "mean_ref_rank": 1.69,
+  "load_s": 21.4,
+  "ms_per_sentence": 408.6,
+  "tokens_per_sentence": 31.1,
+  "weights_mb_fp32": 1976,
+  "rss_increase_mb": 2272,
+  "threads": 4
+}

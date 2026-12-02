@@ -1,0 +1,26 @@
+[
+  {
+    "size": "10K",
+    "vocab": 35919,
+    "ref_token_oov": 0.1729,
+    "refs_with_oov": 0.784
+  },
+  {
+    "size": "100K",
+    "vocab": 132908,
+    "ref_token_oov": 0.0476,
+    "refs_with_oov": 0.322
+  },
+  {
+    "size": "1M",
+    "vocab": 416384,
+    "ref_token_oov": 0.0132,
+    "refs_with_oov": 0.11
+  },
+  {
+    "size": "5M",
+    "vocab": 883602,
+    "ref_token_oov": 0.0046,
+    "refs_with_oov": 0.04
+  }
+]

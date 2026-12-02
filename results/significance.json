@@ -1,0 +1,125 @@
+{
+  "intervals": {
+    "llm_gpt2-uk": {
+      "em": 0.798,
+      "lo": 0.761,
+      "hi": 0.831
+    },
+    "llm_Qwen2.5-0.5B": {
+      "em": 0.53,
+      "lo": 0.486,
+      "hi": 0.573
+    },
+    "news_100K_1gram": {
+      "em": 0.788,
+      "lo": 0.75,
+      "hi": 0.822
+    },
+    "news_100K_2gram": {
+      "em": 0.886,
+      "lo": 0.855,
+      "hi": 0.911
+    },
+    "news_100K_3gram": {
+      "em": 0.892,
+      "lo": 0.862,
+      "hi": 0.916
+    },
+    "news_10K_1gram": {
+      "em": 0.64,
+      "lo": 0.597,
+      "hi": 0.681
+    },
+    "news_10K_2gram": {
+      "em": 0.684,
+      "lo": 0.642,
+      "hi": 0.723
+    },
+    "news_10K_3gram": {
+      "em": 0.688,
+      "lo": 0.646,
+      "hi": 0.727
+    },
+    "news_1M_1gram": {
+      "em": 0.832,
+      "lo": 0.797,
+      "hi": 0.862
+    },
+    "news_1M_2gram": {
+      "em": 0.938,
+      "lo": 0.913,
+      "hi": 0.956
+    },
+    "news_1M_3gram": {
+      "em": 0.942,
+      "lo": 0.918,
+      "hi": 0.959
+    },
+    "news_5M_1gram": {
+      "em": 0.842,
+      "lo": 0.807,
+      "hi": 0.871
+    },
+    "news_5M_2gram": {
+      "em": 0.954,
+      "lo": 0.932,
+      "hi": 0.969
+    },
+    "news_5M_3gram": {
+      "em": 0.958,
+      "lo": 0.937,
+      "hi": 0.972
+    }
+  },
+  "mcnemar": [
+    {
+      "a": "news_5M_1gram",
+      "b": "news_5M_2gram",
+      "only_a_correct": 9,
+      "only_b_correct": 65,
+      "p": 0.0
+    },
+    {
+      "a": "news_5M_2gram",
+      "b": "news_5M_3gram",
+      "only_a_correct": 6,
+      "only_b_correct": 8,
+      "p": 0.7905
+    },
+    {
+      "a": "news_10K_3gram",
+      "b": "news_100K_3gram",
+      "only_a_correct": 3,
+      "only_b_correct": 105,
+      "p": 0.0
+    },
+    {
+      "a": "news_100K_3gram",
+      "b": "news_1M_3gram",
+      "only_a_correct": 7,
+      "only_b_correct": 32,
+      "p": 0.0001
+    },
+    {
+      "a": "news_1M_3gram",
+      "b": "news_5M_3gram",
+      "only_a_correct": 9,
+      "only_b_correct": 17,
+      "p": 0.1686
+    },
+    {
+      "a": "llm_gpt2-uk",
+      "b": "news_5M_3gram",
+      "only_a_correct": 9,
+      "only_b_correct": 89,
+      "p": 0.0
+    },
+    {
+      "a": "llm_Qwen2.5-0.5B",
+      "b": "news_5M_3gram",
+      "only_a_correct": 5,
+      "only_b_correct": 219,
+      "p": 0.0
+    }
+  ]
+}

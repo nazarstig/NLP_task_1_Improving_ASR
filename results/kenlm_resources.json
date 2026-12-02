@@ -1,0 +1,30 @@
+[
+  {
+    "model": "news_5M_1gram.unigram.arpa",
+    "file_mb": 26,
+    "rss_increase_mb": 145,
+    "load_s": 2.03,
+    "us_per_sentence": 2.9
+  },
+  {
+    "model": "news_5M_2gram.binary",
+    "file_mb": 370,
+    "rss_increase_mb": 354,
+    "load_s": 3.17,
+    "us_per_sentence": 1.9
+  },
+  {
+    "model": "news_5M_3gram.binary",
+    "file_mb": 1312,
+    "rss_increase_mb": 1296,
+    "load_s": 12.79,
+    "us_per_sentence": 2.0
+  },
+  {
+    "model": "news_1M_2gram.binary",
+    "file_mb": 120,
+    "rss_increase_mb": 112,
+    "load_s": 1.02,
+    "us_per_sentence": 1.5
+  }
+]

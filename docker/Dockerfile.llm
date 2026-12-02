@@ -1,0 +1,5 @@
+# Bonus experiment: neural LM rescoring on CPU. Extends the KenLM image.
+FROM ukr-kenlm
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir transformers accelerate psutil
+ENV HF_HOME=/work/models/hf

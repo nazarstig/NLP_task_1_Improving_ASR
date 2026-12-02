@@ -1,0 +1,33 @@
+{
+  "raw_lines": 44488269,
+  "empty": 7934123,
+  "filtered": 1607086,
+  "duplicates": 241169,
+  "leaked_reference": 16,
+  "leaked_candidate": 0,
+  "sampled_out": 29705875,
+  "kept": 5000000,
+  "compressed_mb_read": 1228.9,
+  "seconds": 1284,
+  "subsets": {
+    "10K": {
+      "sentences": 10000,
+      "tokens": 160597
+    },
+    "100K": {
+      "sentences": 100000,
+      "tokens": 1622148
+    },
+    "1M": {
+      "sentences": 1000000,
+      "tokens": 16243161
+    },
+    "5M": {
+      "sentences": 5000000,
+      "tokens": 81255003
+    }
+  },
+  "keep_prob": 0.15,
+  "seed": 13,
+  "source": "https://lang.org.ua/static/downloads/ubertext2.0/news/tokenized/ubertext.news.filter_rus_gcld+short.text_only.txt.bz2"
+}

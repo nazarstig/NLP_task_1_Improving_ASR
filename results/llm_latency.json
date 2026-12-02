@@ -1,0 +1,26 @@
+{
+  "Qwen/Qwen2.5-0.5B|1": {
+    "median_ms": 665.8,
+    "mean_ms": 692.3
+  },
+  "Qwen/Qwen2.5-0.5B|4": {
+    "median_ms": 388.9,
+    "mean_ms": 410.9
+  },
+  "Qwen/Qwen2.5-0.5B|8": {
+    "median_ms": 363.3,
+    "mean_ms": 441.0
+  },
+  "malteos/gpt2-uk|1": {
+    "median_ms": 136.4,
+    "mean_ms": 142.8
+  },
+  "malteos/gpt2-uk|4": {
+    "median_ms": 88.0,
+    "mean_ms": 90.1
+  },
+  "malteos/gpt2-uk|8": {
+    "median_ms": 92.9,
+    "mean_ms": 118.8
+  }
+}
