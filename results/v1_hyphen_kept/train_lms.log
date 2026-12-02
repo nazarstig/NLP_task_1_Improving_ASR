@@ -1,0 +1,24 @@
+=== order=1 size=10K ===
+-rw-r--r-- 1 root root 977K Dec  1 19:46 models/news_10K_1gram.unigram.arpa
+=== order=2 size=10K ===
+-rw-r--r-- 1 root root 3.8M Dec  1 19:47 models/news_10K_2gram.binary
+=== order=3 size=10K ===
+-rw-r--r-- 1 root root 7.1M Dec  1 19:47 models/news_10K_3gram.binary
+=== order=1 size=100K ===
+-rw-r--r-- 1 root root 3.9M Dec  1 19:47 models/news_100K_1gram.unigram.arpa
+=== order=2 size=100K ===
+-rw-r--r-- 1 root root 22M Dec  1 19:47 models/news_100K_2gram.binary
+=== order=3 size=100K ===
+-rw-r--r-- 1 root root 51M Dec  1 19:47 models/news_100K_3gram.binary
+=== order=1 size=1M ===
+-rw-r--r-- 1 root root 13M Dec  1 19:47 models/news_1M_1gram.unigram.arpa
+=== order=2 size=1M ===
+-rw-r--r-- 1 root root 117M Dec  1 19:48 models/news_1M_2gram.binary
+=== order=3 size=1M ===
+-rw-r--r-- 1 root root 345M Dec  1 19:50 models/news_1M_3gram.binary
+=== order=1 size=5M ===
+-rw-r--r-- 1 root root 29M Dec  1 19:51 models/news_5M_1gram.unigram.arpa
+=== order=2 size=5M ===
+-rw-r--r-- 1 root root 364M Dec  1 19:54 models/news_5M_2gram.binary
+=== order=3 size=5M ===
+-rw-r--r-- 1 root root 1.3G Dec  1 20:07 models/news_5M_3gram.binary

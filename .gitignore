@@ -1,0 +1,12 @@
+# Large artifacts: corpora and models are reproducible via scripts
+data/raw/
+data/corpus/
+models/
+*.arpa
+*.binary
+tmp/
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

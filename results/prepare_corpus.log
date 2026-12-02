@@ -1,0 +1,76 @@
+[     1s]        1 MB read,           8 lines, kept         1
+[    31s]       29 MB read,     995,176 lines, kept   113,143
+[    61s]       51 MB read,   1,744,244 lines, kept   200,123
+[    91s]       79 MB read,   2,602,935 lines, kept   302,688
+[   121s]      101 MB read,   3,386,540 lines, kept   392,347
+[   151s]      128 MB read,   4,332,764 lines, kept   500,389
+[   181s]      158 MB read,   5,404,833 lines, kept   621,249
+[   211s]      186 MB read,   6,345,245 lines, kept   728,210
+[   241s]      212 MB read,   7,256,135 lines, kept   833,462
+[   271s]      235 MB read,   8,049,508 lines, kept   925,374
+[   301s]      262 MB read,   9,020,307 lines, kept 1,035,848
+[   331s]      286 MB read,   9,868,160 lines, kept 1,130,719
+[   361s]      312 MB read,  10,842,178 lines, kept 1,239,907
+[   391s]      340 MB read,  11,806,810 lines, kept 1,349,039
+[   421s]      367 MB read,  12,794,230 lines, kept 1,458,860
+[   451s]      390 MB read,  13,666,421 lines, kept 1,554,986
+[   481s]      419 MB read,  14,753,765 lines, kept 1,675,522
+[   511s]      441 MB read,  15,594,039 lines, kept 1,768,099
+[   541s]      467 MB read,  16,557,109 lines, kept 1,875,107
+[   571s]      490 MB read,  17,470,799 lines, kept 1,971,231
+[   601s]      513 MB read,  18,379,908 lines, kept 2,066,549
+[   631s]      541 MB read,  19,542,951 lines, kept 2,186,640
+[   661s]      564 MB read,  20,478,323 lines, kept 2,283,566
+[   691s]      598 MB read,  21,831,556 lines, kept 2,423,567
+[   722s]      633 MB read,  23,156,864 lines, kept 2,571,420
+[   752s]      669 MB read,  24,440,682 lines, kept 2,720,974
+[   782s]      704 MB read,  25,634,996 lines, kept 2,859,677
+[   812s]      733 MB read,  26,648,103 lines, kept 2,976,160
+[   842s]      767 MB read,  27,719,251 lines, kept 3,110,371
+[   872s]      798 MB read,  28,818,409 lines, kept 3,241,159
+[   902s]      834 MB read,  30,043,272 lines, kept 3,387,782
+[   932s]      867 MB read,  31,253,167 lines, kept 3,530,011
+[   962s]      902 MB read,  32,497,598 lines, kept 3,671,934
+[   992s]      936 MB read,  33,764,619 lines, kept 3,813,763
+[  1022s]      974 MB read,  35,090,910 lines, kept 3,966,450
+[  1052s]     1008 MB read,  36,367,341 lines, kept 4,107,834
+[  1082s]     1036 MB read,  37,532,511 lines, kept 4,227,714
+[  1112s]     1058 MB read,  38,398,549 lines, kept 4,321,020
+[  1142s]     1087 MB read,  39,395,398 lines, kept 4,434,596
+[  1172s]     1122 MB read,  40,534,695 lines, kept 4,564,578
+[  1202s]     1148 MB read,  41,417,415 lines, kept 4,664,346
+[  1232s]     1174 MB read,  42,391,342 lines, kept 4,769,780
+[  1262s]     1203 MB read,  43,523,271 lines, kept 4,892,879
+{
+  "raw_lines": 44488269,
+  "empty": 7934123,
+  "filtered": 1607086,
+  "duplicates": 241169,
+  "leaked_reference": 16,
+  "leaked_candidate": 0,
+  "sampled_out": 29705875,
+  "kept": 5000000,
+  "compressed_mb_read": 1228.9,
+  "seconds": 1284,
+  "subsets": {
+    "10K": {
+      "sentences": 10000,
+      "tokens": 160597
+    },
+    "100K": {
+      "sentences": 100000,
+      "tokens": 1622148
+    },
+    "1M": {
+      "sentences": 1000000,
+      "tokens": 16243161
+    },
+    "5M": {
+      "sentences": 5000000,
+      "tokens": 81255003
+    }
+  },
+  "keep_prob": 0.15,
+  "seed": 13,
+  "source": "https://lang.org.ua/static/downloads/ubertext2.0/news/tokenized/ubertext.news.filter_rus_gcld+short.text_only.txt.bz2"
+}
